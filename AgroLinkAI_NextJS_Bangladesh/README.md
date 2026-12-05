@@ -1,8 +1,6 @@
 # AgroLink AI — Bangladesh-focused Next.js Round 1 Frontend
 **Team:** AgroBit  
 **Competition:** Aethermind 2026  
-**Project:** 
-**Project:** 
 **Project:** AgroLink AI
 
 ## Bangladesh localization
