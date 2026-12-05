@@ -170,7 +170,7 @@ export default function Home() {
           <div className="infoStrip"><span>ⓘ</span><p>In the full product, farmers and buyers can record agreed terms and declared intermediary fees with consent. The platform will not secretly track individuals or label a broker dishonest without evidence.</p></div>
         </section>}
 
-        <footer className="footer"><span>© 2026 AgroLink AI · Team AgroNex</span><span>Built for Aethermind 2026 · Round 1 frontend prototype</span></footer>
+        <footer className="footer"><span>© 2026 AgroLink AI · Team AgroBit</span><span>Built for Aethermind 2026 · Round 1 frontend prototype</span></footer>
       </main>
 
       {selectedBuyer && <div className="modalBackdrop" onClick={()=>setSelectedBuyer(null)}><div className="modal" onClick={e=>e.stopPropagation()}><button className="modalClose" onClick={()=>setSelectedBuyer(null)}>×</button><div className="modalIcon">{selectedBuyer.icon}</div><div className="eyebrow">SAMPLE BUYER REQUEST</div><h2>{selectedBuyer.title}</h2><p>{selectedBuyer.note}</p><div className="detailList"><span>Buyer</span><b>{selectedBuyer.buyer}</b><span>Location</span><b>{selectedBuyer.location}</b><span>Quantity</span><b>{selectedBuyer.qty}</b><span>প্রস্তাবিত দর (BDT)</span><b>{selectedBuyer.price}</b></div><p className="fieldNote">This is a demonstration listing. No contact or transaction is created.</p><button className="primaryBtn" onClick={()=>setSelectedBuyer(null)}>Close <b>✓</b></button></div></div>}
