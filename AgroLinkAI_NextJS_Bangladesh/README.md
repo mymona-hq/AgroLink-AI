@@ -1,7 +1,9 @@
 # AgroLink AI — Bangladesh-focused Next.js Round 1 Frontend
-**Team:** AgroNex  
+**Team:** AgroBit  
 **Competition:** Aethermind 2026  
-**Project:** Smart Farming, Crop Intelligence & Fair Market Connection Platform
+**Project:** 
+**Project:** 
+**Project:** AgroLink AI
 
 ## Bangladesh localization
 - Target users and market: farmers, buyers and agricultural traders in Bangladesh
@@ -17,7 +19,6 @@ All prices currently shown are clearly illustrative demo values, not verified li
 - Next.js 14 (App Router)
 - JavaScript / React
 - Custom responsive CSS
-- No PHP
 - No backend, database, API integration, or AI/ML implementation
 
 ## Run locally
